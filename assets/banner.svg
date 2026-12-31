@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Geoffrey Knobloch — Founder &amp; Lead Engineer of NEANT TV">
+  <defs>
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090807"/>
+      <stop offset="48%" stop-color="#14110A"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <radialGradient id="goldAura" cx="195" cy="142" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070709" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neantGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="52%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="neantGoldH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="55%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="hairlineGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.06"/>
+      <stop offset="25%" stop-color="#FFD700" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#F59E0B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="emblemClip">
+      <circle cx="195" cy="142" r="66"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="1280" height="320" rx="14" fill="url(#bgCanvas)"/>
+  <rect width="1280" height="320" rx="14" fill="url(#goldAura)"/>
+
+  <!-- 3 Mathematically Concentric Gold Radar Rings Centered Exactly at (195, 142) -->
+  <circle cx="195" cy="142" r="97" fill="none" stroke="#FFD700" stroke-opacity="0.22" stroke-width="1.2"/>
+  <circle cx="195" cy="142" r="126" fill="none" stroke="#FFD700" stroke-opacity="0.14" stroke-width="1.1"/>
+  <circle cx="195" cy="142" r="156" fill="none" stroke="#FFD700" stroke-opacity="0.08" stroke-width="1.0"/>
+
+  <!-- Official NEANT TV Crosshair Emblem (Obsidian + Stark White + Radiant Gold Ring) -->
+  <circle cx="195" cy="142" r="76" fill="url(#neantGold)"/>
+  <circle cx="195" cy="142" r="68" fill="#070709"/>
+  <g clip-path="url(#emblemClip)">
+    <circle cx="195" cy="142" r="66" fill="#FFFFFF"/>
+    <!-- Vertical & Horizontal Offset Crosshair Bars (Exact #070709 Obsidian) -->
+    <rect x="163" y="72" width="17" height="140" fill="#070709"/>
+    <rect x="125" y="156" width="140" height="22" fill="#070709"/>
+  </g>
+
+  <!-- Typography Block -->
+  <text x="322" y="96" fill="#FFD700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">FOUNDER &amp; LEAD ENGINEER · NEANT CORP</text>
+
+  <text x="320" y="162" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">
+    <tspan fill="#FFFFFF">GEOFFREY KNOBLOCH</tspan>
+  </text>
+
+  <!-- Skewed Gold Signature Slash Bar -->
+  <polygon points="322,184 584,184 579,192 317,192" fill="url(#neantGoldH)"/>
+  <polygon points="598,184 636,184 631,192 593,192" fill="#FFD700"/>
+
+  <text x="322" y="226" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500">
+    Building <tspan fill="#FFFFFF" font-weight="700">NEANT</tspan> <tspan fill="url(#neantGold)" font-weight="800">TV</tspan> · Zero-Dependency MCP Servers · WebGPU 3D · Edge Platforms
+  </text>
+
+  <!-- Full-Width Bottom Obsidian Platform Dock (Exact #070709 Tone Unity) -->
+  <path d="M 0 264 L 1280 264 L 1280 306 Q 1280 320 1266 320 L 14 320 Q 0 320 0 306 Z" fill="#070709"/>
+  <rect x="0" y="264" width="1280" height="1.2" fill="url(#hairlineGold)"/>
+
+  <text x="640" y="298" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.8">
+    <tspan fill="#FFD700">NEANT TV</tspan>   ·   MCP SERVERS   ·   CLOUDFLARE WORKERS   ·   WEBGPU 3D   ·   LILLE, FRANCE
+  </text>
+
+  <!-- Subtle Outer Border -->
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="13.5" fill="none" stroke="#FFD700" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>
